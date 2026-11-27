@@ -7,7 +7,7 @@
 :root{--cyan:#00e5ff;--orange:#ff9d00;--bg:#080d18;--panel:#101a2a;--white:#f4f7fb;--muted:#9fb3c8;--green:#5cff9a}
 *{box-sizing:border-box}body{margin:0;color:var(--white);font-family:Segoe UI,Arial,sans-serif;background:radial-gradient(circle at 20% 10%,#102b47 0,#080d18 45%,#050810 100%);min-height:100vh}
 body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.12;background-image:linear-gradient(var(--cyan) 1px,transparent 1px),linear-gradient(90deg,var(--cyan) 1px,transparent 1px);background-size:36px 36px}
-main{position:relative;max-width:1000px;margin:auto;padding:24px 16px 56px}.panel{background:rgba(16,26,42,.92);border:1px solid #1d4563;box-shadow:0 0 24px #00e5ff12;border-radius:18px;padding:20px;margin:16px 0}.brand{text-align:center;padding:32px 18px;border:1px solid var(--cyan);box-shadow:0 0 26px #00e5ff20;border-radius:20px;background:linear-gradient(135deg,#101a2a,#09101b)}.brand small{letter-spacing:3px;color:var(--cyan)}h1{font-size:clamp(2.2rem,7vw,4.7rem);line-height:1;margin:14px 0;color:white;text-shadow:0 0 15px #00e5ff35}h1 span{color:var(--orange)}h2{color:var(--cyan);margin-top:0}h3{color:var(--orange)}.slogan{font-size:clamp(1rem,3vw,1.4rem);font-weight:700}.status{display:inline-block;border:1px solid var(--green);border-radius:999px;color:var(--green);padding:8px 14px;font-weight:700;letter-spacing:1px}.progress{height:12px;background:#263447;border-radius:10px;overflow:hidden;margin:16px 0}.bar{height:100%;width:0;background:linear-gradient(90deg,var(--cyan),var(--orange))}@keyframes boot{to{width:100%}}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}.card{border:1px solid #274661;border-radius:14px;padding:16px;background:#0b1422}.card strong{color:var(--orange);display:block;font-size:1.1rem;margin-bottom:8px}.tag{color:var(--muted);font-size:.92rem}.buttons{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}button{border:1px solid var(--cyan);background:#0b2637;color:var(--white);padding:12px 16px;border-radius:10px;cursor:pointer;font-weight:700}button:hover{background:#12435c}.hidden{display:none}.recipe li{margin:9px 0}.foot{text-align:center;color:var(--muted);font-size:.85rem;padding:20px}.alert{border-color:#9a5b12;color:#ffd28a}.mono{font-family:Consolas,monospace;color:var(--green)}
+main{position:relative;max-width:1000px;margin:auto;padding:24px 16px 56px}.panel{background:rgba(16,26,42,.92);border:1px solid #1d4563;box-shadow:0 0 24px #00e5ff12;border-radius:18px;padding:20px;margin:16px 0}.brand{text-align:center;padding:32px 18px;border:1px solid var(--cyan);box-shadow:0 0 26px #00e5ff20;border-radius:20px;background:linear-gradient(135deg,#101a2a,#09101b)}.brand small{letter-spacing:3px;color:var(--cyan)}h1{font-size:clamp(2.2rem,7vw,4.7rem);line-height:1;margin:14px 0;color:white;text-shadow:0 0 15px #00e5ff35}h1 span{color:var(--orange)}h2{color:var(--cyan);margin-top:0}h3{color:var(--orange)}.slogan{font-size:clamp(1rem,3vw,1.4rem);font-weight:700}.status{display:inline-block;border:1px solid var(--green);border-radius:999px;color:var(--green);padding:8px 14px;font-weight:700;letter-spacing:1px}.progress{height:12px;background:#263447;border-radius:10px;overflow:hidden;margin:16px 0}.bar{height:100%;width:0;background:linear-gradient(90deg,var(--cyan),var(--orange))}.bar.system-boot{animation:boot 3s ease-in-out forwards}@keyframes boot{to{width:100%}}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}.card{border:1px solid #274661;border-radius:14px;padding:16px;background:#0b1422}.card strong{color:var(--orange);display:block;font-size:1.1rem;margin-bottom:8px}.tag{color:var(--muted);font-size:.92rem}.buttons{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}button{border:1px solid var(--cyan);background:#0b2637;color:var(--white);padding:12px 16px;border-radius:10px;cursor:pointer;font-weight:700}button:hover{background:#12435c}.hidden{display:none}.recipe li{margin:9px 0}.foot{text-align:center;color:var(--muted);font-size:.85rem;padding:20px}.alert{border-color:#9a5b12;color:#ffd28a}.mono{font-family:Consolas,monospace;color:var(--green)}
 
 #activation.hidden{display:none!important}
 #celebration.hidden{display:none!important}
@@ -20,7 +20,7 @@ main{position:relative;max-width:1000px;margin:auto;padding:24px 16px 56px}.pane
 <small>CEPSA | SISTEMAS PRESENTA · RELEASE 2026</small>
 <img src="logo.png" alt="Logo CANELAZO 2.0.26 HOT SYSTEM" style="display:block;width:min(100%,560px);margin:0 auto 18px;border-radius:12px"><h1>CANELAZO <span>2.0.26</span></h1><h2>HOT SYSTEM</h2>
 <p class="slogan">La tecnología enfría los problemas…<br>pero nosotros calentamos el ambiente.</p>
-<div class="progress"><div class="bar"></div></div><p class="mono">Inicializando tradición, aroma y buen humor...</p>
+<div class="progress"><div class="bar" id="systemProgressBar"></div></div><p class="mono" id="systemStatus">Inicializando tradición, aroma y buen humor...</p>
 <div class="status">● SYSTEM READY</div>
 </section>
 <section class="panel" style="text-align:center"><h2>DIAGNÓSTICO DEL SISTEMA</h2><h1 style="font-size:clamp(1.8rem,5vw,3rem);color:var(--orange)">ERROR 404</h1><h2 style="color:white">FRÍO NO ENCONTRADO</h2><p>Incidente detectado: temperaturas emocionales bajas y exceso de estrés.<br>Solución desplegada: CANELAZO 2.0.26 – HOT SYSTEM.</p></section>
@@ -77,22 +77,21 @@ activateBtn.addEventListener('click',()=>{
    else{
      clearInterval(timer); countdown.textContent='🔥';
      activation.classList.add('hidden');
-     audio.currentTime=0; audio.play().catch(()=>{});
+     audio.currentTime=0;
      document.body.classList.add('celebrate'); celebration.classList.add('active');
+     audio.play().catch(()=>{countdown.textContent='Audio bloqueado'; setTimeout(()=>{celebration.classList.remove('active'); activation.classList.add('hidden'); document.body.classList.remove('celebrate');},2500);});
 
    }
  },1000);
 });
 tasteBtn.addEventListener('click',()=>{
- audio.currentTime=0; audio.play().catch(()=>{});
- document.body.classList.add('celebrate'); celebration.classList.add('active');
-
  experience.classList.remove('hidden'); diagnostic.classList.add('hidden');
  experienceText.textContent='Desplegando aroma, tradición y buen humor... SYSTEM READY.';
  experience.scrollIntoView({behavior:'smooth',block:'center'});
  tasteBtn.textContent='✅ PROTOCOLO ACTIVADO';
+ tasteBtn.disabled=true;
 });
-audio.addEventListener('ended',()=>{celebration.classList.remove('active');document.body.classList.remove('celebrate');});
+audio.addEventListener('ended',()=>{celebration.classList.remove('active');document.body.classList.remove('celebrate'); const bar=document.getElementById('systemProgressBar'); const status=document.getElementById('systemStatus'); if(bar){bar.classList.remove('system-boot'); void bar.offsetWidth; bar.classList.add('system-boot');} if(status) status.textContent='Sistema desplegado correctamente...';});
 scanBtn.addEventListener('click',()=>{
  diagnostic.classList.remove('hidden'); experience.classList.add('hidden');
  diagnostic.scrollIntoView({behavior:'smooth',block:'center'});
