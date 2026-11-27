@@ -1,69 +1,112 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="es">
 <head>
-<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CANELAZO 2.0.26 | HOT SYSTEM</title>
 <style>
-:root{--cyan:#00e5ff;--orange:#ff9d00;--bg:#080d18;--panel:#101a2a;--white:#f4f7fb;--muted:#9fb3c8;--green:#5cff9a}
-*{box-sizing:border-box}body{margin:0;color:var(--white);font-family:Segoe UI,Arial,sans-serif;background:radial-gradient(circle at 20% 10%,#102b47 0,#080d18 45%,#050810 100%);min-height:100vh}
+:root{--cyan:#00e5ff;--orange:#ff9900;--bg:#07111f;--panel:#101a2a;--white:#f5f7fb;--muted:#b7c7d8;--green:#49f5a5}
+*{box-sizing:border-box}
+body{margin:0;color:var(--white);font-family:Arial,Helvetica,sans-serif;background:radial-gradient(circle at 50% 10%,#102b47 0,#07111f 55%,#050a13 100%);background-attachment:fixed}
 body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.12;background-image:linear-gradient(var(--cyan) 1px,transparent 1px),linear-gradient(90deg,var(--cyan) 1px,transparent 1px);background-size:36px 36px}
-main{position:relative;max-width:1000px;margin:auto;padding:24px 16px 56px}.panel{background:rgba(16,26,42,.92);border:1px solid #1d4563;box-shadow:0 0 24px #00e5ff12;border-radius:18px;padding:20px;margin:16px 0}.brand{text-align:center;padding:32px 18px;border:1px solid var(--cyan);box-shadow:0 0 26px #00e5ff20;border-radius:20px;background:linear-gradient(135deg,#101a2a,#09101b)}.brand small{letter-spacing:3px;color:var(--cyan)}h1{font-size:clamp(2.2rem,7vw,4.7rem);line-height:1;margin:14px 0;color:white;text-shadow:0 0 15px #00e5ff35}h1 span{color:var(--orange)}h2{color:var(--cyan);margin-top:0}h3{color:var(--orange)}.slogan{font-size:clamp(1rem,3vw,1.4rem);font-weight:700}.status{display:inline-block;border:1px solid var(--green);border-radius:999px;color:var(--green);padding:8px 14px;font-weight:700;letter-spacing:1px}.progress{height:12px;background:#263447;border-radius:10px;overflow:hidden;margin:16px 0}.bar{height:100%;width:0;background:linear-gradient(90deg,var(--cyan),var(--orange));animation:boot 2.2s ease-out forwards}@keyframes boot{to{width:100%}}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(210px,1fr));gap:12px}.card{border:1px solid #274661;border-radius:14px;padding:16px;background:#0b1422}.card strong{color:var(--orange);display:block;font-size:1.1rem;margin-bottom:8px}.tag{color:var(--muted);font-size:.92rem}.buttons{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}button{border:1px solid var(--cyan);background:#0b2637;color:var(--white);padding:12px 16px;border-radius:10px;cursor:pointer;font-weight:700}button:hover{background:#12435c}.hidden{display:none}.recipe li{margin:9px 0}.foot{text-align:center;color:var(--muted);font-size:.85rem;padding:20px}.alert{border-color:#9a5b12;color:#ffd28a}.mono{font-family:Consolas,monospace;color:var(--green)}
+main{position:relative;max-width:900px;margin:auto;padding:24px 16px 40px}
+.panel{background:rgba(16,26,42,.94);border:1px solid var(--cyan);border-radius:22px;padding:clamp(20px,4vw,36px);margin:18px 0;box-shadow:0 0 24px #00e5ff14}
+.hero{text-align:center;border-color:var(--orange);padding-top:30px}
+.logo{display:block;width:min(100%,560px);height:auto;margin:0 auto 18px;object-fit:contain}
+.kicker{letter-spacing:3px;color:var(--cyan);font-size:.8rem;font-weight:700}
+h1{font-size:clamp(2.3rem,7vw,4.4rem);margin:10px 0;color:var(--white)}
+.version{color:var(--orange)}
+h2{color:var(--cyan);text-align:center;margin-top:0}
+h3{color:var(--orange)}
+p{line-height:1.65}
+.tagline{font-size:1.15rem;font-weight:700}
+button{cursor:pointer;border:1px solid var(--cyan);background:#07111f;color:var(--white);border-radius:12px;padding:13px 20px;font-weight:bold;letter-spacing:.5px;margin:6px;transition:.2s}
+button:hover{background:var(--cyan);color:#07111f;transform:translateY(-2px)}
+.primary{border-color:var(--orange);color:var(--orange);font-size:1.05rem}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:12px}
+.card{border:1px solid #27415b;border-radius:15px;padding:18px;background:#0b1525}
+.card strong{display:block;color:var(--orange);margin-bottom:8px}
+.mono{font-family:Consolas,monospace;color:var(--green)}
+.hidden{display:none}
+.steps li{margin:10px 0;line-height:1.55}
+footer{text-align:center;color:var(--muted);font-size:.85rem;padding:16px}
+@media print{body{background:#fff;color:#111}body:before,button{display:none}.panel{box-shadow:none;break-inside:avoid;background:white;color:#111;border:1px solid #333}.hero{border:2px solid #333}h2,h3,.kicker,.version{color:#111}main{max-width:100%}}
 </style>
 </head>
-<body><main>
-<section class="brand">
-<small>CEPSA | SISTEMAS PRESENTA · RELEASE 2026</small>
-<img src="logo.png" alt="Logo CANELAZO 2.0.26 HOT SYSTEM" style="display:block;width:min(100%,560px);margin:0 auto 18px;border-radius:12px"><h1>CANELAZO <span>2.0.26</span></h1><h2>HOT SYSTEM</h2>
-<p class="slogan">La tecnología enfría los problemas…<br>pero nosotros calentamos el ambiente.</p>
-<div class="progress"><div class="bar"></div></div><p class="mono">Inicializando tradición, aroma y buen humor...</p>
-<div class="status">● SYSTEM READY</div>
+<body>
+<main>
+<section class="panel hero">
+<div class="kicker">CEPSA | SISTEMAS PRESENTA · RELEASE 2026</div>
+<img class="logo" src="logo.png" alt="Logo Canelazo 2.0.26 HOT SYSTEM" onerror="this.style.display='none'">
+<h1>CANELAZO <span class="version">2.0.26</span></h1>
+<h2>HOT SYSTEM</h2>
+<p class="tagline">La tecnología enfría los problemas…<br>pero nosotros calentamos el ambiente.</p>
+<p class="mono">Inicializando tradición, aroma y buen humor...</p>
+<p><span class="mono">● SYSTEM READY</span></p>
+<button class="primary" onclick="document.getElementById('experiencia').scrollIntoView({behavior:'smooth'})">▶ INICIAR DEGUSTACIÓN</button>
 </section>
-<section class="panel" style="text-align:center"><h2>DIAGNÓSTICO DEL SISTEMA</h2><h1 style="font-size:clamp(1.8rem,5vw,3rem);color:var(--orange)">ERROR 404</h1><h2 style="color:white">FRÍO NO ENCONTRADO</h2><p>Incidente detectado: temperaturas emocionales bajas y exceso de estrés.<br>Solución desplegada: CANELAZO 2.0.26 – HOT SYSTEM.</p></section>
-<section class="panel"><h2>🧪 COMPONENTES DEL SISTEMA</h2><div class="grid">
-<div class="card"><strong>🍊 NARANJILLA | CPU</strong><span class="tag">Procesador de sabor: aporta carácter y equilibrio.</span></div>
-<div class="card"><strong>⚡ PANELA | POWER SUPPLY</strong><span class="tag">Fuente de energía: dulzura tradicional.</span></div>
-<div class="card"><strong>🌿 CANELA | AROMATIC SYSTEM</strong><span class="tag">Sistema aromático: calidez y personalidad.</span></div>
-<div class="card"><strong>🛡️ CLAVO | SECURITY MODULE</strong><span class="tag">Módulo de seguridad: refuerza el perfil especiado.</span></div>
-<div class="card"><strong>⭐ ANÍS | SENSORIAL DRIVER</strong><span class="tag">Driver de experiencia: una nota especial.</span></div>
-<div class="card"><strong>🚀 AGUARDIENTE | OVERCLOCKING</strong><span class="tag">Potencia adicional: calibrada con prudencia.</span></div>
-</div></section>
-<section class="panel recipe"><h2>📋 RECETA | BUILD 2.0.26</h2><h3>Ingredientes (aprox. 1,5–1,8 litros)</h3><ul><li>1 litro de agua</li><li>4 naranjillas maduras</li><li>180–220 g de panela</li><li>3 ramas de canela</li><li>3 clavos de olor</li><li>1 estrella de anís</li><li>Cáscara de naranja (sin la parte blanca)</li><li>200–250 ml de aguardiente, ajustado al gusto</li></ul><h3>Procedimiento de instalación</h3><ol><li>Hervir suavemente agua, canela, clavo y anís durante 10–12 minutos.</li><li>Cocinar las naranjillas hasta suavizar, extraer la pulpa y colarla.</li><li>Agregar pulpa, panela y un poco de cáscara de naranja; cocinar unos 10 minutos.</li><li>Probar y ajustar dulzor y acidez.</li><li>Retirar del fuego, dejar bajar un poco la temperatura e incorporar el aguardiente. No hervir después de añadirlo.</li><li>Servir caliente. ¡Sistema desplegado!</li></ol><p class="tag">El alcohol es opcional; disfruten con moderación y no conduzcan después de consumirlo.</p></section>
-<section class="panel"><h2>📊 MONITOREO</h2><div class="grid"><div class="card"><strong>Servicio</strong><span class="mono">OPERATIVO</span></div><div class="card"><strong>Aroma</strong><span class="mono">EXCELENTE</span></div><div class="card"><strong>Buen humor</strong><span class="mono">100% DETECTADO</span></div><div class="card"><strong>Incidentes</strong><span class="mono">0</span></div><div class="card"><strong>Compatibilidad</strong><span class="mono">HUMANOS</span></div><div class="card"><strong>Licencia</strong><span class="mono">NO REQUERIDA</span></div></div></section>
-<section class="panel"><h2>👨‍💻 EQUIPO DE DESARROLLO</h2><div class="grid"><div class="card"><strong>CEO</strong><span class="tag">Chief Canelazo Officer</span></div><div class="card"><strong>CTO</strong><span class="tag">Chief Thermal Officer</span></div><div class="card"><strong>SYSADMIN</strong><span class="tag">Administrador del Calor</span></div></div><p style="text-align:center;margin-top:20px">Nuestro sistema no elimina el frío... lo convierte en una oportunidad para compartir.</p></section>
-<section class="panel alert" style="text-align:center"><h2 style="color:var(--orange)">⚠ ADVERTENCIA</h2><p>Puede generar conversaciones, risas y alto nivel de compañerismo.</p><h2 style="color:white">¡QUE EL FRÍO SE RINDA!</h2></section>
 
-<section class="panel launch" style="text-align:center;border-color:var(--orange);box-shadow:0 0 24px #ff9d0015">
-<h2>🚀 PROTOCOLO DE DEGUSTACIÓN</h2>
-<p>El sistema está listo. ¿Autorizas iniciar la experiencia sensorial?</p>
-<div class="buttons" style="justify-content:center"><button id="tasteBtn" type="button">🔥 INICIAR DEGUSTACIÓN</button><button id="scanBtn" type="button">🧪 EJECUTAR DIAGNÓSTICO</button></div>
-<div id="experience" class="card hidden" role="status" aria-live="polite" style="margin-top:18px;border-color:var(--green)">
-<h3 style="color:var(--green)">PROTOCOLO ACTIVADO</h3><p class="mono" id="experienceText">Preparando experiencia...</p>
-<p><strong>ADVERTENCIA:</strong> puede provocar sonrisas espontáneas, conversaciones prolongadas y aumento inesperado del compañerismo.</p>
-<h2 style="color:white">ERROR 404: FRÍO NO ENCONTRADO</h2>
+<section class="panel" id="experiencia">
+<h2>🧪 DIAGNÓSTICO DEL SISTEMA</h2>
+<div class="grid">
+<div class="card"><strong>🟠 NARANJILLA | CPU</strong><span>Procesador de sabor: aporta carácter y equilibrio.</span></div>
+<div class="card"><strong>🟡 PANELA | POWER SUPPLY</strong><span>Fuente de energía: dulzura tradicional.</span></div>
+<div class="card"><strong>🟤 CANELA | AROMATIC SYSTEM</strong><span>Calidez, personalidad y aroma.</span></div>
+<div class="card"><strong>🌰 CLAVO | SECURITY MODULE</strong><span>Refuerza el perfil esperado.</span></div>
+<div class="card"><strong>✨ ANÍS | SENSORIAL DRIVER</strong><span>Una nota especial para la experiencia.</span></div>
+<div class="card"><strong>💧 AGUA | INFRAESTRUCTURA</strong><span>La base sobre la que corre todo el sistema.</span></div>
 </div>
-<div id="diagnostic" class="card hidden" role="status" aria-live="polite" style="margin-top:18px"><strong>DIAGNÓSTICO COMPLETADO</strong><div class="grid"><div><span class="tag">Tradición</span><p class="mono">100% COMPATIBLE</p></div><div><span class="tag">Aroma</span><p class="mono">ÓPTIMO</p></div><div><span class="tag">Calidez</span><p class="mono">DETECTADA</p></div><div><span class="tag">Frío</span><p class="mono">NO ENCONTRADO</p></div></div></div>
+<p style="text-align:center"><button onclick="diagnostico()">🧰 EJECUTAR DIAGNÓSTICO</button></p>
+<div id="diag" class="card hidden" style="text-align:center">
+<h3>DIAGNÓSTICO COMPLETADO</h3>
+<p class="mono">Tradición: 100% compatible</p>
+<p class="mono">Aroma: óptimo</p>
+<p class="mono">Calidez: detectada</p>
+<p class="mono">Frío: no encontrado</p>
+<p><strong>¡QUE EL FRÍO SE RINDA!</strong></p>
+</div>
 </section>
 
-<div class="buttons" style="justify-content:center"><button onclick="window.print()">🖨️ Imprimir / Guardar PDF</button><button onclick="document.getElementById('about').classList.toggle('hidden')">ℹ️ Acerca del proyecto</button></div>
-<section id="about" class="panel hidden"><h2>Sobre CANELAZO 2.0.26</h2><p>Una iniciativa del equipo de Sistemas que combina tecnología, tradición ecuatoriana y humor para compartir una experiencia cálida.</p><p class="mono">Versión 2.0.26 | RELEASE 2026 | CEPSA Sistemas | Edición Sierra ecuatoriana</p></section>
-<footer class="foot">CANELAZO 2.0.26 – HOT SYSTEM · CEPSA | SISTEMAS · Una llama de tradición en cada sorbo.</footer>
+<section class="panel">
+<h2>📋 RECETA | BUILD 2.0.26</h2>
+<p><strong>Rendimiento estimado:</strong> 1,5–1,8 litros</p>
+<h3>Ingredientes</h3>
+<ul class="steps">
+<li>1 litro de agua</li><li>4 naranjillas maduras</li><li>180–220 g de panela (ajustar al gusto)</li>
+<li>3 ramas de canela</li><li>Clavos de olor al gusto</li><li>Anís (opcional, según receta)</li>
+<li>Aguardiente, al gusto y opcional, servido con responsabilidad</li>
+</ul>
+<h3>Procedimiento</h3>
+<ol class="steps">
+<li>Lavar las naranjillas y retirar cualquier parte dañada.</li>
+<li>Calentar el agua con panela, canela y clavos hasta que la panela se disuelva y las especias aromatizen el líquido.</li>
+<li>Agregar la naranjilla (jugo o pulpa, según preferencia) y cocinar suavemente unos minutos, evitando un hervor excesivo.</li>
+<li>Colar si se desea una textura más limpia y ajustar el dulzor.</li>
+<li>Servir caliente. Si se añade aguardiente, hacerlo al final, fuera del fuego, y mantener la opción sin alcohol.</li>
+</ol>
+</section>
 
+<section class="panel">
+<h2>🚀 PROTOCOLO DE DEGUSTACIÓN</h2>
+<ol class="steps">
+<li><strong>BOOT:</strong> Reciba la muestra y observe su presentación.</li>
+<li><strong>SCAN:</strong> Evalúe aroma, color y creatividad.</li>
+<li><strong>TEST:</strong> Pruebe un sorbo y analice temperatura, equilibrio y sabor.</li>
+<li><strong>FEEDBACK:</strong> Comparta su diagnóstico con el jurado.</li>
+</ol>
+<p class="mono" style="text-align:center">Aviso del sistema: puede generar sonrisas, conversaciones y alto nivel de compañerismo.</p>
+</section>
+
+<section class="panel" style="text-align:center">
+<h2>🏆 SISTEMA OPERATIVO: COMPAÑERISMO</h2>
+<p>Esta versión no elimina el frío… lo convierte en una oportunidad para compartir.</p>
+<p class="version"><strong>CEPSA | SISTEMAS · HOT SYSTEM · RELEASE 2026</strong></p>
+<button onclick="window.print()">🖨️ IMPRIMIR / GUARDAR PDF</button>
+</section>
+<footer>CANELAZO 2.0.26 – HOT SYSTEM · CEPSA | SISTEMAS · Una llama de tradición en cada sorbo.</footer>
+</main>
 <script>
-const tasteBtn=document.getElementById('tasteBtn');
-const scanBtn=document.getElementById('scanBtn');
-const experience=document.getElementById('experience');
-const diagnostic=document.getElementById('diagnostic');
-const experienceText=document.getElementById('experienceText');
-tasteBtn.addEventListener('click',()=>{
- experience.classList.remove('hidden'); diagnostic.classList.add('hidden');
- experienceText.textContent='Desplegando aroma, tradición y buen humor... SYSTEM READY.';
- experience.scrollIntoView({behavior:'smooth',block:'center'});
- tasteBtn.textContent='✅ PROTOCOLO ACTIVADO';
-});
-scanBtn.addEventListener('click',()=>{
- diagnostic.classList.remove('hidden'); experience.classList.add('hidden');
- diagnostic.scrollIntoView({behavior:'smooth',block:'center'});
-});
+function diagnostico(){const d=document.getElementById('diag');d.classList.remove('hidden');d.scrollIntoView({behavior:'smooth',block:'center'});}
 </script>
-
-</main></body></html>
+</body>
+</html>
