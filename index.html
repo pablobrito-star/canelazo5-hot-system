@@ -20,6 +20,11 @@ h2{color:var(--cyan);text-align:center;margin-top:0}
 h3{color:var(--orange)}
 p{line-height:1.65}
 .tagline{font-size:1.15rem;font-weight:700}
+.progress-wrap{margin:22px 0 10px;background:#13243a;border:1px solid #27415b;border-radius:999px;height:14px;overflow:hidden}
+.progress-bar{width:0;height:100%;background:linear-gradient(90deg,var(--cyan),var(--green),var(--orange));border-radius:999px;transition:width 2.4s ease}
+.progress-label{font-family:Consolas,monospace;color:var(--green);font-size:.9rem;min-height:1.4em}
+.boot-overlay{font-family:Consolas,monospace;color:var(--orange);font-size:clamp(2rem,8vw,4rem);font-weight:900;text-shadow:0 0 18px #ff990088;min-height:1.3em;margin:10px 0}
+.boot-glow{animation:glow 1s ease-in-out infinite alternate}@keyframes glow{from{text-shadow:0 0 8px #00e5ff55}to{text-shadow:0 0 26px #00e5ff}}
 button{cursor:pointer;border:1px solid var(--cyan);background:#07111f;color:var(--white);border-radius:12px;padding:13px 20px;font-weight:bold;letter-spacing:.5px;margin:6px;transition:.2s}
 button:hover{background:var(--cyan);color:#07111f;transform:translateY(-2px)}
 .primary{border-color:var(--orange);color:var(--orange);font-size:1.05rem}
@@ -41,9 +46,14 @@ footer{text-align:center;color:var(--muted);font-size:.85rem;padding:16px}
 <h1>CANELAZO <span class="version">2.0.26</span></h1>
 <h2>HOT SYSTEM</h2>
 <p class="tagline">La tecnología enfría los problemas…<br>pero nosotros calentamos el ambiente.</p>
-<p class="mono">Inicializando tradición, aroma y buen humor...</p>
-<p><span class="mono">● SYSTEM READY</span></p>
-<button class="primary" onclick="document.getElementById('experiencia').scrollIntoView({behavior:'smooth'})">▶ INICIAR DEGUSTACIÓN</button>
+<div class="boot-overlay boot-glow" id="countdown">READY?</div>
+<p class="mono" id="bootmsg">Presione para iniciar el sistema y activar el audio tradicional...</p>
+<div class="progress-wrap" aria-label="Barra de avance del sistema"><div class="progress-bar" id="bootbar"></div></div>
+<p class="progress-label" id="bootlabel">BOOT: 0%</p>
+<p><span class="mono" id="readyflag">◌ SISTEMA EN ESPERA</span></p>
+<audio id="bootaudio" src="Haber_las_canelas.mp3" preload="auto"></audio>
+<button class="primary" id="startboot" onclick="startBoot()">⚡ INICIAR SISTEMA + AUDIO</button>
+<button onclick="document.getElementById('experiencia').scrollIntoView({behavior:'smooth'})">▶ IR A DEGUSTACIÓN</button>
 </section>
 
 <section class="panel" id="experiencia">
@@ -107,6 +117,24 @@ footer{text-align:center;color:var(--muted);font-size:.85rem;padding:16px}
 </main>
 <script>
 function diagnostico(){const d=document.getElementById('diag');d.classList.remove('hidden');d.scrollIntoView({behavior:'smooth',block:'center'});}
+function startBoot(){
+ const bar=document.getElementById('bootbar'),label=document.getElementById('bootlabel'),flag=document.getElementById('readyflag'),msg=document.getElementById('bootmsg'),count=document.getElementById('countdown'),audio=document.getElementById('bootaudio'),btn=document.getElementById('startboot');
+ btn.disabled=true;btn.textContent='⚙️ INICIALIZANDO...';
+ const sequence=['3','2','1','🔥'];
+ let i=0;
+ function tick(){
+  if(i<sequence.length){count.textContent=sequence[i];msg.textContent=i===3?'Cargando tradición, aroma y buen humor...':'Preparando módulos...';i++;setTimeout(tick,650);}
+  else{
+   count.textContent='BOOT';bar.style.width='100%';label.textContent='BOOT: 100% · SYSTEM READY';
+   flag.textContent='● SYSTEM READY';msg.textContent='Tradición, aroma y buen humor: módulos cargados.';
+   audio.currentTime=0;audio.play().catch(()=>{msg.textContent='Sistema listo. Si el audio no inició, pulse nuevamente el botón de audio del navegador.';});
+   btn.textContent='🔊 AUDIO EN REPRODUCCIÓN';
+   setTimeout(()=>{btn.disabled=false;btn.textContent='🔁 REINICIAR AUDIO / SISTEMA';},1800);
+  }
+ }
+ bar.style.width='0%';label.textContent='BOOT: INICIALIZANDO';tick();
+}
+
 </script>
 </body>
 </html>
