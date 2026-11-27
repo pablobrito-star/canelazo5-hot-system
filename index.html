@@ -31,7 +31,39 @@ main{position:relative;max-width:1000px;margin:auto;padding:24px 16px 56px}.pane
 <section class="panel"><h2>📊 MONITOREO</h2><div class="grid"><div class="card"><strong>Servicio</strong><span class="mono">OPERATIVO</span></div><div class="card"><strong>Aroma</strong><span class="mono">EXCELENTE</span></div><div class="card"><strong>Buen humor</strong><span class="mono">100% DETECTADO</span></div><div class="card"><strong>Incidentes</strong><span class="mono">0</span></div><div class="card"><strong>Compatibilidad</strong><span class="mono">HUMANOS</span></div><div class="card"><strong>Licencia</strong><span class="mono">NO REQUERIDA</span></div></div></section>
 <section class="panel"><h2>👨‍💻 EQUIPO DE DESARROLLO</h2><div class="grid"><div class="card"><strong>CEO</strong><span class="tag">Chief Canelazo Officer</span></div><div class="card"><strong>CTO</strong><span class="tag">Chief Thermal Officer</span></div><div class="card"><strong>SYSADMIN</strong><span class="tag">Administrador del Calor</span></div></div><p style="text-align:center;margin-top:20px">Nuestro sistema no elimina el frío... lo convierte en una oportunidad para compartir.</p></section>
 <section class="panel alert" style="text-align:center"><h2 style="color:var(--orange)">⚠ ADVERTENCIA</h2><p>Puede generar conversaciones, risas y alto nivel de compañerismo.</p><h2 style="color:white">¡QUE EL FRÍO SE RINDA!</h2></section>
+
+<section class="panel launch" style="text-align:center;border-color:var(--orange);box-shadow:0 0 24px #ff9d0015">
+<h2>🚀 PROTOCOLO DE DEGUSTACIÓN</h2>
+<p>El sistema está listo. ¿Autorizas iniciar la experiencia sensorial?</p>
+<div class="buttons" style="justify-content:center"><button id="tasteBtn" type="button">🔥 INICIAR DEGUSTACIÓN</button><button id="scanBtn" type="button">🧪 EJECUTAR DIAGNÓSTICO</button></div>
+<div id="experience" class="card hidden" role="status" aria-live="polite" style="margin-top:18px;border-color:var(--green)">
+<h3 style="color:var(--green)">PROTOCOLO ACTIVADO</h3><p class="mono" id="experienceText">Preparando experiencia...</p>
+<p><strong>ADVERTENCIA:</strong> puede provocar sonrisas espontáneas, conversaciones prolongadas y aumento inesperado del compañerismo.</p>
+<h2 style="color:white">ERROR 404: FRÍO NO ENCONTRADO</h2>
+</div>
+<div id="diagnostic" class="card hidden" role="status" aria-live="polite" style="margin-top:18px"><strong>DIAGNÓSTICO COMPLETADO</strong><div class="grid"><div><span class="tag">Tradición</span><p class="mono">100% COMPATIBLE</p></div><div><span class="tag">Aroma</span><p class="mono">ÓPTIMO</p></div><div><span class="tag">Calidez</span><p class="mono">DETECTADA</p></div><div><span class="tag">Frío</span><p class="mono">NO ENCONTRADO</p></div></div></div>
+</section>
+
 <div class="buttons" style="justify-content:center"><button onclick="window.print()">🖨️ Imprimir / Guardar PDF</button><button onclick="document.getElementById('about').classList.toggle('hidden')">ℹ️ Acerca del proyecto</button></div>
 <section id="about" class="panel hidden"><h2>Sobre CANELAZO 2.0.26</h2><p>Una iniciativa del equipo de Sistemas que combina tecnología, tradición ecuatoriana y humor para compartir una experiencia cálida.</p><p class="mono">Versión 2.0.26 | RELEASE 2026 | CEPSA Sistemas | Edición Sierra ecuatoriana</p></section>
 <footer class="foot">CANELAZO 2.0.26 – HOT SYSTEM · CEPSA | SISTEMAS · Una llama de tradición en cada sorbo.</footer>
+
+<script>
+const tasteBtn=document.getElementById('tasteBtn');
+const scanBtn=document.getElementById('scanBtn');
+const experience=document.getElementById('experience');
+const diagnostic=document.getElementById('diagnostic');
+const experienceText=document.getElementById('experienceText');
+tasteBtn.addEventListener('click',()=>{
+ experience.classList.remove('hidden'); diagnostic.classList.add('hidden');
+ experienceText.textContent='Desplegando aroma, tradición y buen humor... SYSTEM READY.';
+ experience.scrollIntoView({behavior:'smooth',block:'center'});
+ tasteBtn.textContent='✅ PROTOCOLO ACTIVADO';
+});
+scanBtn.addEventListener('click',()=>{
+ diagnostic.classList.remove('hidden'); experience.classList.add('hidden');
+ diagnostic.scrollIntoView({behavior:'smooth',block:'center'});
+});
+</script>
+
 </main></body></html>
