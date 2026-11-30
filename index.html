@@ -27,83 +27,37 @@ main.pre-reveal{visibility:hidden;}
 <div class="status">● SYSTEM READY</div>
 </section>
 <section class="panel" style="text-align:center"><h2>DIAGNÓSTICO DEL SISTEMA</h2><h1 style="font-size:clamp(1.8rem,5vw,3rem);color:var(--orange)">ERROR 404</h1><h2 style="color:white">FRÍO NO ENCONTRADO</h2><p>Incidente detectado: temperaturas emocionales bajas y exceso de estrés.<br>Solución desplegada: CANELAZO 2.0.26 – HOT SYSTEM.</p></section>
-<section class="panel"><h2>🧪 COMPONENTES DEL SISTEMA</h2><div class="grid">
-<div class="card"><strong>🍊 NARANJILLA | CPU</strong><span class="tag">Procesador de sabor: aporta carácter y equilibrio.</span></div>
-<div class="card"><strong>⚡ PANELA | POWER SUPPLY</strong><span class="tag">Fuente de energía: dulzura tradicional.</span></div>
-<div class="card"><strong>🌿 CANELA | AROMATIC SYSTEM</strong><span class="tag">Sistema aromático: calidez y personalidad.</span></div>
-<div class="card"><strong>🛡️ CLAVO | SECURITY MODULE</strong><span class="tag">Módulo de seguridad: refuerza el perfil especiado.</span></div>
-<div class="card"><strong>⭐ ANÍS | SENSORIAL DRIVER</strong><span class="tag">Driver de experiencia: una nota especial.</span></div>
-<div class="card"><strong>🚀 AGUARDIENTE | OVERCLOCKING</strong><span class="tag">Potencia adicional: calibrada con prudencia.</span></div>
-</div></section>
-<section class="panel recipe"><h2>📋 RECETA | BUILD 2.0.26</h2><h3>Ingredientes (aprox. 1,5–1,8 litros)</h3><ul><li>1 litro de agua</li><li>4 naranjillas maduras</li><li>180–220 g de panela</li><li>3 ramas de canela</li><li>3 clavos de olor</li><li>1 estrella de anís</li><li>Cáscara de naranja (sin la parte blanca)</li><li>200–250 ml de aguardiente, ajustado al gusto</li></ul><h3>Procedimiento de instalación</h3><ol><li>Hervir suavemente agua, canela, clavo y anís durante 10–12 minutos.</li><li>Cocinar las naranjillas hasta suavizar, extraer la pulpa y colarla.</li><li>Agregar pulpa, panela y un poco de cáscara de naranja; cocinar unos 10 minutos.</li><li>Probar y ajustar dulzor y acidez.</li><li>Retirar del fuego, dejar bajar un poco la temperatura e incorporar el aguardiente. No hervir después de añadirlo.</li><li>Servir caliente. ¡Sistema desplegado!</li></ol><p class="tag">El alcohol es opcional; disfruten con moderación y no conduzcan después de consumirlo.</p></section>
+
+
 <section class="panel"><h2>📊 MONITOREO</h2><div class="grid"><div class="card"><strong>Servicio</strong><span class="mono">OPERATIVO</span></div><div class="card"><strong>Aroma</strong><span class="mono">EXCELENTE</span></div><div class="card"><strong>Buen humor</strong><span class="mono">100% DETECTADO</span></div><div class="card"><strong>Incidentes</strong><span class="mono">0</span></div><div class="card"><strong>Compatibilidad</strong><span class="mono">HUMANOS</span></div><div class="card"><strong>Licencia</strong><span class="mono">NO REQUERIDA</span></div></div></section>
 <section class="panel"><h2>👨‍💻 EQUIPO DE DESARROLLO</h2><div class="grid"><div class="card"><strong>CEO</strong><span class="tag">Chief Canelazo Officer</span></div><div class="card"><strong>CTO</strong><span class="tag">Chief Thermal Officer</span></div><div class="card"><strong>SYSADMIN</strong><span class="tag">Administrador del Calor</span></div></div><p style="text-align:center;margin-top:20px">Nuestro sistema no elimina el frío... lo convierte en una oportunidad para compartir.</p></section>
 <section class="panel alert" style="text-align:center"><h2 style="color:var(--orange)">⚠ ADVERTENCIA</h2><p>Puede generar conversaciones, risas y alto nivel de compañerismo.</p><h2 style="color:white">¡QUE EL FRÍO SE RINDA!</h2></section>
 
-<section class="panel launch" style="text-align:center;border-color:var(--orange);box-shadow:0 0 24px #ff9d0015">
-<h2>🚀 PROTOCOLO DE DEGUSTACIÓN</h2>
-<p>El sistema está listo. ¿Autorizas iniciar la experiencia sensorial?</p>
-<div class="buttons" style="justify-content:center"><button id="tasteBtn" type="button">🔥 INICIAR DEGUSTACIÓN</button><button id="scanBtn" type="button">🧪 EJECUTAR DIAGNÓSTICO</button></div>
-<div id="experience" class="card hidden" role="status" aria-live="polite" style="margin-top:18px;border-color:var(--green)">
-<h3 style="color:var(--green)">PROTOCOLO ACTIVADO</h3><p class="mono" id="experienceText">Preparando experiencia...</p>
-<p><strong>ADVERTENCIA:</strong> puede provocar sonrisas espontáneas, conversaciones prolongadas y aumento inesperado del compañerismo.</p>
-<h2 style="color:white">ERROR 404: FRÍO NO ENCONTRADO</h2>
-</div>
-<div id="diagnostic" class="card hidden" role="status" aria-live="polite" style="margin-top:18px"><strong>DIAGNÓSTICO COMPLETADO</strong><div class="grid"><div><span class="tag">Tradición</span><p class="mono">100% COMPATIBLE</p></div><div><span class="tag">Aroma</span><p class="mono">ÓPTIMO</p></div><div><span class="tag">Calidez</span><p class="mono">DETECTADA</p></div><div><span class="tag">Frío</span><p class="mono">NO ENCONTRADO</p></div></div></div>
-</section>
+<section id="menuPanel" class="panel" style="text-align:center;border-color:var(--cyan)">
+<h2>🖥️ PANEL PRINCIPAL DE OPERACIONES</h2><p class="tag">Selecciona una operación del HOT SYSTEM</p>
+<div class="buttons" style="justify-content:center">
+<button id="recipeBtn">📋 INGREDIENTES Y RECETA</button><button id="tasteBtn">🔥 INICIAR DEGUSTACIÓN</button><button id="scanBtn">🧪 EJECUTAR DIAGNÓSTICO</button><button id="resultBtn">📊 RESULTADO DEL DIAGNÓSTICO</button><button id="finaleBtn">🏁 FINALIZAR PRESENTACIÓN</button>
+</div></section>
+<section id="recipePanel" class="panel hidden"><h2>📋 RECETA | BUILD 2.0.26</h2><h3>Ingredientes (aprox. 1,5–1,8 litros)</h3><ul><li>1 litro de agua</li><li>4 naranjillas maduras</li><li>180–220 g de panela</li><li>3 ramas de canela</li><li>3 clavos de olor</li><li>1 estrella de anís</li><li>Cáscara de naranja (sin la parte blanca)</li><li>200–250 ml de aguardiente, ajustado al gusto</li></ul><h3>Procedimiento de instalación</h3><ol><li>Hervir suavemente agua, canela, clavo y anís durante 10–12 minutos.</li><li>Cocinar las naranjillas hasta suavizar, extraer la pulpa y colarla.</li><li>Agregar pulpa, panela y un poco de cáscara de naranja; cocinar unos 10 minutos.</li><li>Probar y ajustar dulzor y acidez.</li><li>Retirar del fuego, dejar bajar un poco la temperatura e incorporar el aguardiente. No hervir después de añadirlo.</li><li>Servir caliente. ¡Sistema desplegado!</li></ol><p class="tag">El alcohol es opcional; disfruten con moderación y no conduzcan después de consumirlo.</p><h3>🧪 COMPONENTES DEL SISTEMA</h3><div class="grid"><div class="card"><strong>🍊 NARANJILLA | CPU</strong><span class="tag">Procesador de sabor: aporta carácter y equilibrio.</span></div><div class="card"><strong>⚡ PANELA | POWER SUPPLY</strong><span class="tag">Fuente de energía: dulzura tradicional.</span></div><div class="card"><strong>🌿 CANELA | AROMATIC SYSTEM</strong><span class="tag">Sistema aromático: calidez y personalidad.</span></div><div class="card"><strong>🛡️ CLAVO | SECURITY MODULE</strong><span class="tag">Módulo de seguridad: refuerza el perfil especiado.</span></div><div class="card"><strong>⭐ ANÍS | SENSORIAL DRIVER</strong><span class="tag">Driver de experiencia: una nota especial.</span></div><div class="card"><strong>🚀 AGUARDIENTE | OVERCLOCKING</strong><span class="tag">Potencia adicional: calibrada con prudencia.</span></div></div><div class="buttons"><button class="returnMenu">↩ VOLVER AL MENÚ PRINCIPAL</button></div></section>
+<section id="experiencePanel" class="panel hidden" style="text-align:center;border-color:var(--orange)"><div id="experience" class="card"><h3 style="color:var(--green)">PROTOCOLO ACTIVADO</h3><p class="mono" id="experienceText">Preparando experiencia...</p><p><strong>ADVERTENCIA:</strong> puede provocar sonrisas espontáneas, conversaciones prolongadas y aumento inesperado del compañerismo.</p><h2 style="color:white">ERROR 404: FRÍO NO ENCONTRADO</h2></div><div class="buttons" style="justify-content:center"><button class="returnMenu">↩ VOLVER AL MENÚ PRINCIPAL</button></div></section>
+<section id="diagnosticPanel" class="panel hidden" role="status" aria-live="polite"><h2>📊 RESULTADO DEL DIAGNÓSTICO</h2><strong>DIAGNÓSTICO COMPLETADO</strong><div class="grid"><div class="card"><span class="tag">Tradición</span><p class="mono">100% COMPATIBLE</p></div><div class="card"><span class="tag">Aroma</span><p class="mono">ÓPTIMO</p></div><div class="card"><span class="tag">Calidez</span><p class="mono">DETECTADA</p></div><div class="card"><span class="tag">Frío</span><p class="mono">NO ENCONTRADO</p></div></div><div class="buttons"><button class="returnMenu">↩ VOLVER AL MENÚ PRINCIPAL</button></div></section>
 
-<div class="buttons" style="justify-content:center"><button id="finaleBtn" type="button">🏁 FINALIZAR PRESENTACIÓN</button><button onclick="window.print()">🖨️ Imprimir / Guardar PDF</button><button onclick="document.getElementById('about').classList.toggle('hidden')">ℹ️ Acerca del proyecto</button></div>
+
+
+<div class="buttons" style="justify-content:center"><button onclick="window.print()">🖨️ Imprimir / Guardar PDF</button><button onclick="document.getElementById('about').classList.toggle('hidden')">ℹ️ Acerca del proyecto</button></div>
 <section id="about" class="panel hidden"><h2>Sobre CANELAZO 2.0.26</h2><p>Una iniciativa del equipo de Sistemas que combina tecnología, tradición ecuatoriana y humor para compartir una experiencia cálida.</p><p class="mono">Versión 2.0.26 | RELEASE 2026 | CEPSA Sistemas | Edición Sierra ecuatoriana</p></section>
 <footer class="foot">CANELAZO 2.0.26 – HOT SYSTEM · CEPSA | SISTEMAS · Una llama de tradición en cada sorbo.</footer>
 
 <script>
-const tasteBtn=document.getElementById('tasteBtn');
-const scanBtn=document.getElementById('scanBtn');
-const experience=document.getElementById('experience');
-const diagnostic=document.getElementById('diagnostic');
-const experienceText=document.getElementById('experienceText');
-const audio=document.getElementById('canelasAudio');
-const celebration=document.getElementById('celebration');
-const activation=document.getElementById('activation');
-const activateBtn=document.getElementById('activateBtn');
-const countdown=document.getElementById('countdown');
-const activationBar=document.getElementById('activationBar');
-const finale=document.getElementById('finale');
-const finaleBtn=document.getElementById('finaleBtn');
-const closeFinale=document.getElementById('closeFinale');
-finaleBtn.addEventListener('click',()=>finale.classList.remove('hidden'));
-closeFinale.addEventListener('click',()=>finale.classList.add('hidden'));
-let countdownStarted=false;
-activateBtn.addEventListener('click',()=>{
- if(countdownStarted)return; countdownStarted=true;
- activateBtn.classList.add('hidden'); countdown.classList.remove('hidden');
- activationBar.style.width='100%';
- let seconds=5; countdown.textContent=seconds;
- const timer=setInterval(()=>{
-   seconds--;
-   if(seconds>0){countdown.textContent=seconds;}
-   else{
-     clearInterval(timer); countdown.textContent='🔥';
-     activation.classList.add('hidden');
-     audio.currentTime=0;
-     document.body.classList.add('celebrate'); celebration.classList.add('active');
-     audio.play().catch(()=>{countdown.textContent='Audio bloqueado'; setTimeout(()=>{celebration.classList.remove('active'); activation.classList.add('hidden'); document.body.classList.remove('celebrate');},2500);});
-
-   }
- },1000);
-});
-tasteBtn.addEventListener('click',()=>{
- experience.classList.remove('hidden'); diagnostic.classList.add('hidden');
- experienceText.textContent='Desplegando aroma, tradición y buen humor... SYSTEM READY.';
- experience.scrollIntoView({behavior:'smooth',block:'center'});
- tasteBtn.textContent='✅ PROTOCOLO ACTIVADO';
- tasteBtn.disabled=true;
-});
-audio.addEventListener('ended',()=>{celebration.classList.remove('active');document.body.classList.remove('celebrate'); const main=document.querySelector('main'); if(main) main.classList.remove('pre-reveal'); const bar=document.getElementById('systemProgressBar'); const status=document.getElementById('systemStatus'); if(bar){bar.classList.remove('system-boot'); void bar.offsetWidth; bar.classList.add('system-boot');} if(status) status.textContent='Sistema desplegado correctamente...';});
-scanBtn.addEventListener('click',()=>{
- diagnostic.classList.remove('hidden'); experience.classList.add('hidden');
- diagnostic.scrollIntoView({behavior:'smooth',block:'center'});
-});
-</script>
-
-</main></body></html>
+const audio=document.getElementById('canelasAudio'), celebration=document.getElementById('celebration'), activation=document.getElementById('activation'), activateBtn=document.getElementById('activateBtn'), countdown=document.getElementById('countdown'), activationBar=document.getElementById('activationBar'), finale=document.getElementById('finale'), finaleBtn=document.getElementById('finaleBtn'), closeFinale=document.getElementById('closeFinale');
+const main=document.querySelector('main'), menu=document.getElementById('menuPanel'), recipePanel=document.getElementById('recipePanel'), experiencePanel=document.getElementById('experiencePanel'), diagnosticPanel=document.getElementById('diagnosticPanel');
+function showPanel(panel){[menu,recipePanel,experiencePanel,diagnosticPanel].forEach(p=>p.classList.add('hidden'));panel.classList.remove('hidden');panel.scrollIntoView({behavior:'smooth',block:'start'});}
+document.getElementById('recipeBtn').addEventListener('click',()=>showPanel(recipePanel));
+document.getElementById('tasteBtn').addEventListener('click',()=>{document.getElementById('experienceText').textContent='Desplegando aroma, tradición y buen humor... SYSTEM READY.';showPanel(experiencePanel);});
+document.getElementById('scanBtn').addEventListener('click',()=>{document.getElementById('systemStatus').textContent='Diagnóstico ejecutado: verificando tradición, aroma y calidez...';showPanel(experiencePanel);document.getElementById('experienceText').textContent='🧪 DIAGNÓSTICO EN EJECUCIÓN... Tradición, aroma y calidez detectados. Selecciona Resultado del diagnóstico en el menú para visualizar el reporte.';});
+document.getElementById('resultBtn').addEventListener('click',()=>showPanel(diagnosticPanel));
+document.querySelectorAll('.returnMenu').forEach(b=>b.addEventListener('click',()=>showPanel(menu)));
+finaleBtn.addEventListener('click',()=>finale.classList.remove('hidden'));closeFinale.addEventListener('click',()=>finale.classList.add('hidden'));
+let countdownStarted=false;activateBtn.addEventListener('click',()=>{if(countdownStarted)return;countdownStarted=true;activateBtn.classList.add('hidden');countdown.classList.remove('hidden');activationBar.style.width='100%';let seconds=5;countdown.textContent=seconds;const timer=setInterval(()=>{seconds--;if(seconds>0)countdown.textContent=seconds;else{clearInterval(timer);countdown.textContent='🔥';activation.classList.add('hidden');audio.currentTime=0;document.body.classList.add('celebrate');celebration.classList.add('active');audio.play().catch(()=>{celebration.classList.remove('active');document.body.classList.remove('celebrate');main.classList.remove('pre-reveal');});}},1000);});
+audio.addEventListener('ended',()=>{celebration.classList.remove('active');document.body.classList.remove('celebrate');main.classList.remove('pre-reveal');const bar=document.getElementById('systemProgressBar'),status=document.getElementById('systemStatus');if(bar){bar.classList.remove('system-boot');void bar.offsetWidth;bar.classList.add('system-boot');}if(status)status.textContent='Sistema desplegado correctamente...';menu.scrollIntoView({behavior:'smooth',block:'start'});});
+</script></main></body></html>
